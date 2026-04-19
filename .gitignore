@@ -1,0 +1,12 @@
+# 플러그인 설치 경로
+/plugin/
+/pack/
+
+# Neovim이 자동 생성하는 데이터
+*.swp
+undo/
+Session.vim
+.netrwhist
+
+# 로그 및 런타임 데이터
+shada/
