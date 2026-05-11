@@ -10,7 +10,7 @@ return {
 			indent = { enable = true },
 			autotage = { enable = true },
 			ensure_installed = {
-				"lua", "vim", "vimdoc", "query", "markdown", "typescript",
+				"lua", "vim", "vimdoc", "query", "markdown", "typescript", "go", "rust", "toml",
 			},
 			auto_install = false,
 		})

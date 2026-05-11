@@ -189,20 +189,21 @@ return {
 				}
 			}
 
-			vim.lsp.config['rust_analyzer'] = {
-				cmd = { 'rust-analyzer' },
-				filetypes = { 'rust' },
-				root_markers = { 'Cargo.toml', 'rust-project.json', '.git' },
-				capabilities = caps,
-				settings = {
-					['rust-analyzer'] = {
-						cargo = { allFeatures = true },
-						formatting = {
-							command = { "rustfmt" }
-						},
-					},
-				},
-			}
+			-- Rust
+			-- vim.lsp.config['rust_analyzer'] = {
+			--	cmd = { 'rust-analyzer' },
+			--	filetypes = { 'rust' },
+			--	root_markers = { 'Cargo.toml', 'rust-project.json', '.git' },
+			--	capabilities = caps,
+			--	settings = {
+			--		['rust-analyzer'] = {
+			--			cargo = { allFeatures = true },
+			--			formatting = {
+			--				command = { "rustfmt" }
+			--			},
+			--		},
+			--	},
+			-- }
 
 			-- C / C++ via clangd
 			vim.lsp.config['clangd'] = {
@@ -258,6 +259,7 @@ return {
 				},
 			}
 
+			-- go
 			vim.lsp.config['gopls'] = {
 				cmd = { 'gopls' },
 				filetypes = { 'go', 'gomod', 'gowork', 'gotmpl' },
@@ -282,6 +284,7 @@ return {
 				capabilities = caps,
 			}
 
+			-- python
 			vim.lsp.config['pyright'] = {
 				cmd = { 'pyright-langserver', '--stdio' },
 				filetypes = { 'python' },
